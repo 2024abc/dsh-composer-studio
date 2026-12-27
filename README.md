@@ -6,10 +6,10 @@
 
 ## 安装
 
-- **DSH 插件市场**：在 DSH 的插件市场搜索「Composer Studio」或 `dsh-composer-studio`。
-- **npm**：`dsh plugin --profile <你的 profile> add dsh-composer-studio`
-- **GitHub 源码**：`dsh plugin --profile <你的 profile> add github:2024abc/dsh-composer-studio`
+- **GitHub 源码（当前可安装）**：`dsh plugin --profile <你的 profile> add github:2024abc/dsh-composer-studio`
 - **本地目录**：`dsh plugin --profile <你的 profile> add <本地目录路径>`，或在 DSH 的插件页选择「添加插件」。
+- **DSH 插件市场**：收录后可在插件市场搜索「Composer Studio」或 `dsh-composer-studio`。
+- **npm**：尚未发布；发布后可用 `dsh plugin --profile <你的 profile> add dsh-composer-studio`。
 
 安装或升级后，如果工具条没有立即出现「格式」「提示词」和 ↕ 高度手柄，请刷新页面或新开会话。
 
