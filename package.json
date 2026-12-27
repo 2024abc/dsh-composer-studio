@@ -1,0 +1,58 @@
+{
+  "name": "dsh-composer-studio",
+  "version": "1.5.0",
+  "description": "Markdown formatting with heading levels 1–6, right-click selection actions, custom XML tags, a resizable composer, prompt library export/import and a local DSH prompt-summary skill that saves prompt templates, automatic unsent-draft backup, and a reusable editable prompt library for the DeepSeek Harness composer. Enter inserts a newline by default; Ctrl+Enter sends.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "composer",
+    "markdown",
+    "prompt-library",
+    "prompt-templates"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2024abc/dsh-composer-studio.git"
+  },
+  "homepage": "https://github.com/2024abc/dsh-composer-studio#readme",
+  "bugs": {
+    "url": "https://github.com/2024abc/dsh-composer-studio/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-api-workspace-files"
+      ]
+    }
+  }
+}
