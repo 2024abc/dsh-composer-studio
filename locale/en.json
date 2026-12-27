@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer Studio",
+    "description": "Adds Markdown formatting tools, a right-click editing menu for selected text, a manually resizable composer, automatic unsent-draft backup, an editable prompt library with JSON export/import, and a local SKILL entry that turns a successful operation into a prompt template in the prompt library (not a new skill). Enter inserts a newline by default and Ctrl/Cmd+Enter sends. Formatting covers bold, italic, strikethrough, inline code, heading levels 1–6, quotes, lists, custom XML tags, and code blocks. Drafts, prompts, and settings stay in this browser; the prompt-summary flow writes to a hidden inbox file in the current workspace, synced into the library when the prompt panel opens."
+  }
+}
